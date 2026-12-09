@@ -1,0 +1,762 @@
+{
+  "name": "AI 算力与硬件",
+  "summary": "GPU/ASIC 是核心，但瓶颈在其周边：先进封装、HBM、光互连（激光芯片与 InP 衬底）、电力与散热。光互连是 Serenity 重点挖掘的方向，电源（800V 直流）是新兴瓶颈。",
+  "note": "示例数据：份额与评分为整理时的大致水平和主观判断，标“披露/报道”的有公开出处，其余为推测，请以最新财报和行业数据核实。",
+  "segments": [
+    {
+      "id": "inp",
+      "stage": "上游",
+      "name": "InP 衬底",
+      "description": "激光芯片的衬底材料",
+      "structure": "少数几家",
+      "bottleneck": {
+        "concentration": 5,
+        "substitution": 5,
+        "rigidity": 5,
+        "expansion": 4,
+        "tightness": 5,
+        "expectation_gap": 4
+      },
+      "bottleneck_reason": "供应商极少、扩产慢、受出口管制，Serenity 的核心案例。",
+      "companies": [
+        {
+          "name": "AXT",
+          "ticker": "AXTI",
+          "market": "美股",
+          "share": "主要供应商之一",
+          "advantages": "垂直整合",
+          "confidence": "报道"
+        },
+        {
+          "name": "住友电工",
+          "ticker": "5802.T",
+          "market": "日股",
+          "share": "主要供应商之一",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "JX 金属",
+          "ticker": "5016.T",
+          "market": "日股",
+          "share": "供应商",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "InP 交期",
+        "出口许可"
+      ]
+    },
+    {
+      "id": "laser",
+      "stage": "上游",
+      "name": "光芯片（EML/CW 激光器）",
+      "description": "光模块的发光源，高速 EML 和硅光用 CW 光源",
+      "structure": "寡头偏紧",
+      "bottleneck": {
+        "concentration": 4,
+        "substitution": 5,
+        "rigidity": 5,
+        "expansion": 4,
+        "tightness": 5,
+        "expectation_gap": 3
+      },
+      "bottleneck_reason": "高速 EML 产能集中在少数厂商，认证周期长。",
+      "companies": [
+        {
+          "name": "Lumentum",
+          "ticker": "LITE",
+          "market": "美股",
+          "share": "EML 龙头之一",
+          "advantages": "磷化铟激光器",
+          "confidence": "推测"
+        },
+        {
+          "name": "Coherent",
+          "ticker": "COHR",
+          "market": "美股",
+          "share": "垂直整合",
+          "advantages": "衬底到模块",
+          "confidence": "推测"
+        },
+        {
+          "name": "AAOI",
+          "ticker": "AAOI",
+          "market": "美股",
+          "share": "自有激光器产线",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "源杰科技",
+          "ticker": "688498.SS",
+          "market": "A股",
+          "share": "国产光芯片",
+          "advantages": "CW 光源",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "EML 缺货",
+        "激光器扩产"
+      ]
+    },
+    {
+      "id": "foundry_pkg",
+      "stage": "上游",
+      "name": "先进制程与 CoWoS",
+      "description": "AI 芯片制造与 2.5D 封装",
+      "structure": "台积电独大",
+      "bottleneck": {
+        "concentration": 5,
+        "substitution": 5,
+        "rigidity": 5,
+        "expansion": 5,
+        "tightness": 4,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "详见半导体链。",
+      "companies": [
+        {
+          "name": "台积电",
+          "ticker": "TSM",
+          "market": "美股",
+          "share": "72.5% 代工份额",
+          "advantages": "",
+          "confidence": "报道"
+        }
+      ],
+      "watch_signals": [
+        "CoWoS 产能"
+      ]
+    },
+    {
+      "id": "hbm",
+      "stage": "上游",
+      "name": "HBM",
+      "description": "见存储链",
+      "structure": "三家寡头",
+      "bottleneck": {
+        "concentration": 5,
+        "substitution": 5,
+        "rigidity": 5,
+        "expansion": 5,
+        "tightness": 5,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "详见存储链。",
+      "companies": [
+        {
+          "name": "SK 海力士",
+          "ticker": "000660.KS",
+          "market": "韩股",
+          "share": "50%",
+          "advantages": "",
+          "confidence": "报道"
+        },
+        {
+          "name": "三星电子",
+          "ticker": "005930.KS",
+          "market": "韩股",
+          "share": "33%",
+          "advantages": "",
+          "confidence": "报道"
+        },
+        {
+          "name": "美光",
+          "ticker": "MU",
+          "market": "美股",
+          "share": "18%",
+          "advantages": "",
+          "confidence": "报道"
+        }
+      ],
+      "watch_signals": [
+        "HBM 价格"
+      ]
+    },
+    {
+      "id": "pcb",
+      "stage": "上游",
+      "name": "PCB 与 ABF 载板",
+      "description": "GPU 板卡、交换机用高多层 PCB 与封装载板",
+      "structure": "中台日主导",
+      "bottleneck": {
+        "concentration": 3,
+        "substitution": 3,
+        "rigidity": 4,
+        "expansion": 3,
+        "tightness": 4,
+        "expectation_gap": 3
+      },
+      "bottleneck_reason": "高多层 HDI 与 ABF 载板供给偏紧。",
+      "companies": [
+        {
+          "name": "胜宏科技",
+          "ticker": "300476.SZ",
+          "market": "A股",
+          "share": "AI 服务器 PCB",
+          "advantages": "英伟达供应链",
+          "confidence": "推测"
+        },
+        {
+          "name": "沪电股份",
+          "ticker": "002463.SZ",
+          "market": "A股",
+          "share": "交换机/服务器 PCB",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "揖斐电",
+          "ticker": "4062.T",
+          "market": "日股",
+          "share": "ABF 载板龙头",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "欣兴电子",
+          "ticker": "3037.TW",
+          "market": "台股",
+          "share": "ABF 载板",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "载板涨价",
+        "高多层产能"
+      ]
+    },
+    {
+      "id": "gpu",
+      "stage": "中游",
+      "name": "GPU / AI ASIC",
+      "description": "训练与推理加速芯片",
+      "structure": "英伟达主导",
+      "bottleneck": {
+        "concentration": 4,
+        "substitution": 4,
+        "rigidity": 5,
+        "expansion": 3,
+        "tightness": 4,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "英伟达主导，ASIC 份额在上升。",
+      "companies": [
+        {
+          "name": "英伟达",
+          "ticker": "NVDA",
+          "market": "美股",
+          "share": "AI 加速器主导",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "AMD",
+          "ticker": "AMD",
+          "market": "美股",
+          "share": "第二",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "博通",
+          "ticker": "AVGO",
+          "market": "美股",
+          "share": "定制 ASIC 龙头",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "Marvell",
+          "ticker": "MRVL",
+          "market": "美股",
+          "share": "定制 ASIC/光 DSP",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "寒武纪",
+          "ticker": "688256.SS",
+          "market": "A股",
+          "share": "国产",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "海光信息",
+          "ticker": "688041.SS",
+          "market": "A股",
+          "share": "国产",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "GPU 交期",
+        "ASIC 新客户"
+      ]
+    },
+    {
+      "id": "optics",
+      "stage": "中游",
+      "name": "光模块",
+      "description": "800G/1.6T 光模块，集群互连",
+      "structure": "中国厂商份额领先",
+      "bottleneck": {
+        "concentration": 3,
+        "substitution": 3,
+        "rigidity": 5,
+        "expansion": 2,
+        "tightness": 4,
+        "expectation_gap": 2
+      },
+      "bottleneck_reason": "中国厂商主导高速光模块，但上游光芯片受制于人。",
+      "companies": [
+        {
+          "name": "中际旭创",
+          "ticker": "300308.SZ",
+          "market": "A股",
+          "share": "高速光模块龙头",
+          "advantages": "1.6T 量产",
+          "confidence": "推测"
+        },
+        {
+          "name": "新易盛",
+          "ticker": "300502.SZ",
+          "market": "A股",
+          "share": "高速光模块",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "天孚通信",
+          "ticker": "300394.SZ",
+          "market": "A股",
+          "share": "光器件/光引擎",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "Coherent",
+          "ticker": "COHR",
+          "market": "美股",
+          "share": "光模块 + 激光",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "1.6T 出货",
+        "光芯片供给"
+      ]
+    },
+    {
+      "id": "cpo",
+      "stage": "中游",
+      "name": "硅光 / CPO",
+      "description": "光电共封装，下一代交换机与 GPU 互连",
+      "structure": "早期",
+      "bottleneck": {
+        "concentration": 3,
+        "substitution": 4,
+        "rigidity": 4,
+        "expansion": 3,
+        "tightness": 3,
+        "expectation_gap": 3
+      },
+      "bottleneck_reason": "架构切换期，供应链仍在定型。",
+      "companies": [
+        {
+          "name": "博通",
+          "ticker": "AVGO",
+          "market": "美股",
+          "share": "CPO 交换机",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "英伟达",
+          "ticker": "NVDA",
+          "market": "美股",
+          "share": "CPO 交换机",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "台积电",
+          "ticker": "TSM",
+          "market": "美股",
+          "share": "COUPE 硅光平台",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "CPO 量产时间表"
+      ]
+    },
+    {
+      "id": "switch",
+      "stage": "中游",
+      "name": "交换芯片与交换机",
+      "description": "集群网络",
+      "structure": "寡头",
+      "bottleneck": {
+        "concentration": 4,
+        "substitution": 4,
+        "rigidity": 4,
+        "expansion": 3,
+        "tightness": 3,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "",
+      "companies": [
+        {
+          "name": "博通",
+          "ticker": "AVGO",
+          "market": "美股",
+          "share": "以太网交换芯片龙头",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "Arista",
+          "ticker": "ANET",
+          "market": "美股",
+          "share": "数据中心交换机",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "锐捷网络",
+          "ticker": "301165.SZ",
+          "market": "A股",
+          "share": "国内交换机",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "800G 交换机出货"
+      ]
+    },
+    {
+      "id": "server",
+      "stage": "中游",
+      "name": "服务器与整机柜",
+      "description": "GPU 服务器、NVL 整机柜组装",
+      "structure": "ODM 集中",
+      "bottleneck": {
+        "concentration": 2,
+        "substitution": 1,
+        "rigidity": 4,
+        "expansion": 1,
+        "tightness": 3,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "组装环节可替代性高、利润率低。",
+      "companies": [
+        {
+          "name": "工业富联",
+          "ticker": "601138.SS",
+          "market": "A股",
+          "share": "英伟达整机柜主力",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "广达",
+          "ticker": "2382.TW",
+          "market": "台股",
+          "share": "云服务器 ODM",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "纬创",
+          "ticker": "3231.TW",
+          "market": "台股",
+          "share": "GPU 基板",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "超微电脑",
+          "ticker": "SMCI",
+          "market": "美股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "浪潮信息",
+          "ticker": "000977.SZ",
+          "market": "A股",
+          "share": "国内服务器龙头",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "整机柜出货"
+      ]
+    },
+    {
+      "id": "power",
+      "stage": "配套",
+      "name": "电源与 800V 直流供电",
+      "description": "数据中心配电、UPS、服务器电源、高压直流",
+      "structure": "分散",
+      "bottleneck": {
+        "concentration": 3,
+        "substitution": 3,
+        "rigidity": 4,
+        "expansion": 3,
+        "tightness": 4,
+        "expectation_gap": 3
+      },
+      "bottleneck_reason": "功率密度提升，800V HVDC 是新兴瓶颈（推测）。",
+      "companies": [
+        {
+          "name": "Vertiv",
+          "ticker": "VRT",
+          "market": "美股",
+          "share": "数据中心电源与热管理龙头",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "台达电",
+          "ticker": "2308.TW",
+          "market": "台股",
+          "share": "服务器电源龙头",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "麦格米特",
+          "ticker": "002851.SZ",
+          "market": "A股",
+          "share": "服务器电源",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "易事特",
+          "ticker": "300376.SZ",
+          "market": "A股",
+          "share": "UPS/储能",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "800V 方案落地",
+        "电网接入排队"
+      ]
+    },
+    {
+      "id": "cooling",
+      "stage": "配套",
+      "name": "液冷散热",
+      "description": "冷板与浸没式液冷",
+      "structure": "分散",
+      "bottleneck": {
+        "concentration": 2,
+        "substitution": 2,
+        "rigidity": 4,
+        "expansion": 2,
+        "tightness": 4,
+        "expectation_gap": 2
+      },
+      "bottleneck_reason": "高功耗 GPU 必须液冷。",
+      "companies": [
+        {
+          "name": "Vertiv",
+          "ticker": "VRT",
+          "market": "美股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "英维克",
+          "ticker": "002837.SZ",
+          "market": "A股",
+          "share": "国内液冷龙头",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "奇鋐科技",
+          "ticker": "3017.TW",
+          "market": "台股",
+          "share": "散热模组",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "液冷渗透率"
+      ]
+    },
+    {
+      "id": "cloud",
+      "stage": "下游",
+      "name": "云厂商与 AI 公司",
+      "description": "需求源头",
+      "structure": "巨头集中",
+      "bottleneck": {
+        "concentration": 2,
+        "substitution": 1,
+        "rigidity": 3,
+        "expansion": 1,
+        "tightness": 4,
+        "expectation_gap": 0
+      },
+      "bottleneck_reason": "看资本开支。",
+      "companies": [
+        {
+          "name": "微软",
+          "ticker": "MSFT",
+          "market": "美股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "谷歌",
+          "ticker": "GOOGL",
+          "market": "美股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "亚马逊",
+          "ticker": "AMZN",
+          "market": "美股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "Meta",
+          "ticker": "META",
+          "market": "美股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "甲骨文",
+          "ticker": "ORCL",
+          "market": "美股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "腾讯控股",
+          "ticker": "0700.HK",
+          "market": "港股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "资本开支指引"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "inp",
+      "to": "laser",
+      "label": "衬底"
+    },
+    {
+      "from": "laser",
+      "to": "optics",
+      "label": "激光芯片"
+    },
+    {
+      "from": "laser",
+      "to": "cpo",
+      "label": "外置光源"
+    },
+    {
+      "from": "foundry_pkg",
+      "to": "gpu",
+      "label": "制造封装"
+    },
+    {
+      "from": "hbm",
+      "to": "gpu",
+      "label": "HBM"
+    },
+    {
+      "from": "pcb",
+      "to": "server",
+      "label": "PCB/载板"
+    },
+    {
+      "from": "gpu",
+      "to": "server",
+      "label": "GPU"
+    },
+    {
+      "from": "optics",
+      "to": "cloud",
+      "label": "集群互连"
+    },
+    {
+      "from": "cpo",
+      "to": "switch",
+      "label": "CPO"
+    },
+    {
+      "from": "switch",
+      "to": "server",
+      "label": "网络"
+    },
+    {
+      "from": "server",
+      "to": "cloud",
+      "label": "整机柜"
+    },
+    {
+      "from": "power",
+      "to": "cloud",
+      "label": "供电"
+    },
+    {
+      "from": "cooling",
+      "to": "cloud",
+      "label": "散热"
+    }
+  ],
+  "news_keywords": [
+    "光模块",
+    "1.6T",
+    "CPO",
+    "EML 激光器",
+    "磷化铟",
+    "AI 服务器",
+    "液冷",
+    "800V 直流",
+    "HBM",
+    "optical transceiver",
+    "co-packaged optics",
+    "AI data center power",
+    "hyperscaler capex",
+    "Nvidia supply chain"
+  ],
+  "as_of": "2026-12-09"
+}

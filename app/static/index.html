@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>产业链追踪</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>产业链追踪</h1>
+  <nav id="tabs">
+    <button data-tab="chain" class="active">产业链</button>
+    <button data-tab="company">公司透视</button>
+    <button data-tab="news">事件流</button>
+    <button data-tab="ask">问答</button>
+    <button data-tab="watch">自选</button>
+  </nav>
+  <span id="status" class="muted"></span>
+</header>
+
+<main>
+  <!-- 产业链 -->
+  <section id="tab-chain" class="tab active">
+    <aside class="side">
+      <h3>产业链</h3>
+      <ul id="chain-list" class="list"></ul>
+      <h3>拆解新行业</h3>
+      <input id="new-chain" placeholder="如：人形机器人、光伏、创新药">
+      <input id="new-chain-focus" placeholder="关注重点（可选）">
+      <button id="btn-new-chain">生成</button>
+      <p class="hint">由大模型生成，约 1–2 分钟。已有的链再生成会覆盖。</p>
+    </aside>
+    <div class="content">
+      <div id="chain-head"></div>
+      <div id="graph"></div>
+      <p class="legend">节点颜色 = 瓶颈评分（<span class="sw s1"></span>低 <span class="sw s3"></span>中 <span class="sw s5"></span>高）；从左到右：上游 → 中游 → 下游，底部是配套环节。点击节点看详情。</p>
+      <div class="two">
+        <div>
+          <h3>瓶颈雷达</h3>
+          <table id="radar"></table>
+        </div>
+        <div id="segment-detail"><p class="muted">点击图上的环节查看代表企业、跟踪信号和相关新闻。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 公司 -->
+  <section id="tab-company" class="tab">
+    <div class="bar">
+      <input id="company-input" placeholder="公司名或代码，如 苹果、中际旭创、AXTI">
+      <button id="btn-company">查看</button>
+      <button id="btn-company-gen" class="secondary">用大模型生成/刷新上下游</button>
+    </div>
+    <div id="company-view"></div>
+  </section>
+
+  <!-- 事件流 -->
+  <section id="tab-news" class="tab">
+    <div class="bar">
+      <select id="news-chain"><option value="">全部产业链</option></select>
+      <input id="news-company" placeholder="按公司筛选（可选）">
+      <button id="btn-news-filter">筛选</button>
+      <button id="btn-news-refresh" class="secondary">立即抓取并分析</button>
+    </div>
+    <div id="news-list"></div>
+  </section>
+
+  <!-- 问答 -->
+  <section id="tab-ask" class="tab">
+    <div class="bar">
+      <select id="ask-chain"><option value="">不限产业链</option></select>
+      <input id="ask-company" placeholder="相关公司（可选）">
+    </div>
+    <textarea id="ask-q" rows="3" placeholder="例如：1.6T 光模块的 EML 激光芯片主要由谁供应？哪个环节最紧？"></textarea>
+    <button id="btn-ask">提问</button>
+    <div id="ask-a" class="answer"></div>
+  </section>
+
+  <!-- 自选 -->
+  <section id="tab-watch" class="tab">
+    <div class="bar">
+      <input id="w-name" placeholder="名称，如 中际旭创">
+      <input id="w-ticker" placeholder="代码，如 300308.SZ">
+      <input id="w-note" placeholder="备注/投资论点（可选）">
+      <button id="btn-watch-add">加入自选</button>
+    </div>
+    <table id="watch-table"></table>
+  </section>
+</main>
+
+<div id="toast"></div>
+<script src="/static/cytoscape.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

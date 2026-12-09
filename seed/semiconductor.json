@@ -1,0 +1,761 @@
+{
+  "name": "半导体",
+  "summary": "AI 数据中心资本开支是当前最大的需求驱动。最紧的环节是先进制程代工、先进封装（CoWoS）和 HBM；EUV 光刻和 EDA 是长期独家/寡头环节。",
+  "note": "示例数据：份额与评分为整理时的大致水平和主观判断，标“披露/报道”的有公开出处，其余为推测，请以最新财报和行业数据核实。",
+  "segments": [
+    {
+      "id": "eda",
+      "stage": "上游",
+      "name": "EDA 与 IP",
+      "description": "芯片设计软件与可授权的处理器/接口 IP",
+      "structure": "双寡头 + Arm 独大",
+      "bottleneck": {
+        "concentration": 5,
+        "substitution": 5,
+        "rigidity": 5,
+        "expansion": 2,
+        "tightness": 2,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "Synopsys、Cadence 合计占绝大多数份额，迁移成本极高；但已是成熟大市值公司，预期差小。",
+      "companies": [
+        {
+          "name": "Synopsys",
+          "ticker": "SNPS",
+          "market": "美股",
+          "share": "双寡头之一",
+          "advantages": "全流程 EDA + 接口 IP",
+          "confidence": "推测"
+        },
+        {
+          "name": "Cadence",
+          "ticker": "CDNS",
+          "market": "美股",
+          "share": "双寡头之一",
+          "advantages": "模拟/封装仿真强",
+          "confidence": "推测"
+        },
+        {
+          "name": "Arm",
+          "ticker": "ARM",
+          "market": "美股",
+          "share": "移动端 CPU 架构近乎垄断",
+          "advantages": "生态与授权模式",
+          "confidence": "推测"
+        },
+        {
+          "name": "华大九天",
+          "ticker": "301269.SZ",
+          "market": "A股",
+          "share": "国产 EDA 龙头",
+          "advantages": "模拟全流程工具国产替代",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "出口管制变化",
+        "国产 EDA 导入进度"
+      ]
+    },
+    {
+      "id": "euv",
+      "stage": "上游",
+      "name": "EUV 光刻机",
+      "description": "7nm 以下先进制程必需的极紫外光刻设备",
+      "structure": "独家",
+      "bottleneck": {
+        "concentration": 5,
+        "substitution": 5,
+        "rigidity": 5,
+        "expansion": 5,
+        "tightness": 3,
+        "expectation_gap": 0
+      },
+      "bottleneck_reason": "ASML 是唯一供应商，交付周期长；市场早已充分认知。",
+      "companies": [
+        {
+          "name": "ASML",
+          "ticker": "ASML",
+          "market": "美股",
+          "share": "EUV 独家",
+          "advantages": "光源、光学、整机集成",
+          "confidence": "报道"
+        }
+      ],
+      "watch_signals": [
+        "High-NA EUV 订单",
+        "对华出口限制"
+      ]
+    },
+    {
+      "id": "equipment",
+      "stage": "上游",
+      "name": "前道设备（刻蚀/沉积/量测）",
+      "description": "晶圆制造中的刻蚀、薄膜沉积、清洗、量测等设备",
+      "structure": "寡头",
+      "bottleneck": {
+        "concentration": 4,
+        "substitution": 4,
+        "rigidity": 4,
+        "expansion": 4,
+        "tightness": 3,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "美日寡头为主，国产设备在成熟制程快速替代。",
+      "companies": [
+        {
+          "name": "应用材料",
+          "ticker": "AMAT",
+          "market": "美股",
+          "share": "沉积龙头",
+          "advantages": "产品线最全",
+          "confidence": "推测"
+        },
+        {
+          "name": "泛林集团",
+          "ticker": "LRCX",
+          "market": "美股",
+          "share": "刻蚀龙头",
+          "advantages": "高深宽比刻蚀",
+          "confidence": "推测"
+        },
+        {
+          "name": "东京电子",
+          "ticker": "8035.T",
+          "market": "日股",
+          "share": "涂胶显影龙头",
+          "advantages": "涂胶显影近乎垄断",
+          "confidence": "推测"
+        },
+        {
+          "name": "KLA",
+          "ticker": "KLAC",
+          "market": "美股",
+          "share": "量测检测龙头",
+          "advantages": "过程控制",
+          "confidence": "推测"
+        },
+        {
+          "name": "北方华创",
+          "ticker": "002371.SZ",
+          "market": "A股",
+          "share": "国产平台型龙头",
+          "advantages": "刻蚀/沉积/清洗全覆盖",
+          "confidence": "推测"
+        },
+        {
+          "name": "中微公司",
+          "ticker": "688012.SS",
+          "market": "A股",
+          "share": "国产刻蚀龙头",
+          "advantages": "CCP/ICP 刻蚀",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "国产设备中标率",
+        "晶圆厂资本开支"
+      ]
+    },
+    {
+      "id": "wafer",
+      "stage": "上游",
+      "name": "硅片",
+      "description": "晶圆制造的基础材料",
+      "structure": "寡头",
+      "bottleneck": {
+        "concentration": 4,
+        "substitution": 3,
+        "rigidity": 4,
+        "expansion": 4,
+        "tightness": 2,
+        "expectation_gap": 2
+      },
+      "bottleneck_reason": "前五家占大多数份额，但当前供需偏宽松。",
+      "companies": [
+        {
+          "name": "信越化学",
+          "ticker": "4063.T",
+          "market": "日股",
+          "share": "硅片龙头之一",
+          "advantages": "300mm 高端硅片",
+          "confidence": "推测"
+        },
+        {
+          "name": "SUMCO",
+          "ticker": "3436.T",
+          "market": "日股",
+          "share": "硅片龙头之一",
+          "advantages": "长约绑定大客户",
+          "confidence": "推测"
+        },
+        {
+          "name": "环球晶圆",
+          "ticker": "6488.TWO",
+          "market": "台股",
+          "share": "前三",
+          "advantages": "并购扩张",
+          "confidence": "推测"
+        },
+        {
+          "name": "沪硅产业",
+          "ticker": "688126.SS",
+          "market": "A股",
+          "share": "国产 300mm 龙头",
+          "advantages": "国产替代",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "硅片合约价",
+        "库存天数"
+      ]
+    },
+    {
+      "id": "materials",
+      "stage": "上游",
+      "name": "电子材料（光刻胶/特气/靶材）",
+      "description": "光刻胶、电子特气、湿化学品、溅射靶材等",
+      "structure": "日美主导，细分分散",
+      "bottleneck": {
+        "concentration": 3,
+        "substitution": 4,
+        "rigidity": 4,
+        "expansion": 3,
+        "tightness": 2,
+        "expectation_gap": 3
+      },
+      "bottleneck_reason": "高端光刻胶由日企主导，认证周期长；细分品类多，冷门标的多。",
+      "companies": [
+        {
+          "name": "东京应化",
+          "ticker": "4186.T",
+          "market": "日股",
+          "share": "光刻胶龙头之一",
+          "advantages": "EUV/ArF 光刻胶",
+          "confidence": "推测"
+        },
+        {
+          "name": "南大光电",
+          "ticker": "300346.SZ",
+          "market": "A股",
+          "share": "国产光刻胶/特气",
+          "advantages": "ArF 光刻胶验证",
+          "confidence": "推测"
+        },
+        {
+          "name": "江丰电子",
+          "ticker": "300666.SZ",
+          "market": "A股",
+          "share": "国产靶材龙头",
+          "advantages": "超高纯金属靶材",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "日本出口管制",
+        "国产材料验证进度"
+      ]
+    },
+    {
+      "id": "compound",
+      "stage": "上游",
+      "name": "化合物半导体衬底（InP/GaAs/SiC）",
+      "description": "光芯片、射频、功率器件用衬底",
+      "structure": "少数几家",
+      "bottleneck": {
+        "concentration": 4,
+        "substitution": 4,
+        "rigidity": 4,
+        "expansion": 4,
+        "tightness": 4,
+        "expectation_gap": 4
+      },
+      "bottleneck_reason": "InP 衬底供应商极少且受出口管制影响，光通信放量后供需趋紧（参见 Serenity 的 AXTI 案例）。",
+      "companies": [
+        {
+          "name": "AXT",
+          "ticker": "AXTI",
+          "market": "美股",
+          "share": "InP 衬底主要供应商之一",
+          "advantages": "中国产能 + 垂直整合原材料",
+          "confidence": "报道"
+        },
+        {
+          "name": "住友电工",
+          "ticker": "5802.T",
+          "market": "日股",
+          "share": "InP/GaAs 衬底龙头之一",
+          "advantages": "日本本土产能",
+          "confidence": "推测"
+        },
+        {
+          "name": "JX 金属",
+          "ticker": "5016.T",
+          "market": "日股",
+          "share": "InP 衬底供应商",
+          "advantages": "高纯材料",
+          "confidence": "推测"
+        },
+        {
+          "name": "天岳先进",
+          "ticker": "688234.SS",
+          "market": "A股",
+          "share": "SiC 衬底龙头之一",
+          "advantages": "导电型/半绝缘 SiC",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "InP 衬底交期与涨价",
+        "镓/铟出口许可"
+      ]
+    },
+    {
+      "id": "design",
+      "stage": "中游",
+      "name": "芯片设计（GPU/ASIC/SoC）",
+      "description": "AI 加速器、CPU、手机 SoC、网络芯片设计",
+      "structure": "英伟达主导 AI 加速器",
+      "bottleneck": {
+        "concentration": 3,
+        "substitution": 3,
+        "rigidity": 4,
+        "expansion": 2,
+        "tightness": 3,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "英伟达占 AI 加速器大头，定制 ASIC 在上升。",
+      "companies": [
+        {
+          "name": "英伟达",
+          "ticker": "NVDA",
+          "market": "美股",
+          "share": "AI 加速器主导",
+          "advantages": "CUDA 生态 + 系统级方案",
+          "confidence": "推测"
+        },
+        {
+          "name": "AMD",
+          "ticker": "AMD",
+          "market": "美股",
+          "share": "GPU 第二",
+          "advantages": "MI 系列 + CPU",
+          "confidence": "推测"
+        },
+        {
+          "name": "博通",
+          "ticker": "AVGO",
+          "market": "美股",
+          "share": "定制 ASIC 龙头",
+          "advantages": "为谷歌等定制 TPU/XPU",
+          "confidence": "推测"
+        },
+        {
+          "name": "高通",
+          "ticker": "QCOM",
+          "market": "美股",
+          "share": "安卓 SoC 龙头",
+          "advantages": "通信 + SoC",
+          "confidence": "推测"
+        },
+        {
+          "name": "海光信息",
+          "ticker": "688041.SS",
+          "market": "A股",
+          "share": "国产 x86/DCU",
+          "advantages": "国产算力",
+          "confidence": "推测"
+        },
+        {
+          "name": "寒武纪",
+          "ticker": "688256.SS",
+          "market": "A股",
+          "share": "国产 AI 芯片",
+          "advantages": "云端训练/推理芯片",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "云厂商资本开支",
+        "ASIC 新项目"
+      ]
+    },
+    {
+      "id": "foundry",
+      "stage": "中游",
+      "name": "晶圆代工",
+      "description": "按设计图纸制造晶圆，先进制程决定 AI 芯片供给",
+      "structure": "台积电一家独大",
+      "bottleneck": {
+        "concentration": 5,
+        "substitution": 5,
+        "rigidity": 5,
+        "expansion": 5,
+        "tightness": 4,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "台积电 72.5%、三星 5.9%、中芯国际 5.4%（TrendForce 2026 Q2）；先进制程几乎只有台积电。",
+      "companies": [
+        {
+          "name": "台积电",
+          "ticker": "TSM",
+          "market": "美股",
+          "share": "72.5%",
+          "advantages": "3nm/2nm 与 CoWoS 一体化",
+          "confidence": "报道"
+        },
+        {
+          "name": "三星电子",
+          "ticker": "005930.KS",
+          "market": "韩股",
+          "share": "5.9%",
+          "advantages": "存储 + 代工",
+          "confidence": "报道"
+        },
+        {
+          "name": "中芯国际",
+          "ticker": "688981.SS",
+          "market": "A股",
+          "share": "5.4%",
+          "advantages": "国内最大代工厂",
+          "confidence": "报道"
+        },
+        {
+          "name": "华虹半导体",
+          "ticker": "1347.HK",
+          "market": "港股",
+          "share": "国内特色工艺",
+          "advantages": "功率/嵌入式存储",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "先进制程涨价",
+        "产能利用率",
+        "海外建厂进度"
+      ]
+    },
+    {
+      "id": "memory",
+      "stage": "中游",
+      "name": "存储芯片（DRAM/HBM/NAND）",
+      "description": "见“存储”产业链详细拆解",
+      "structure": "三家寡头",
+      "bottleneck": {
+        "concentration": 4,
+        "substitution": 4,
+        "rigidity": 4,
+        "expansion": 4,
+        "tightness": 5,
+        "expectation_gap": 2
+      },
+      "bottleneck_reason": "HBM 与 DRAM 处于涨价周期，详见“存储”链。",
+      "companies": [
+        {
+          "name": "SK 海力士",
+          "ticker": "000660.KS",
+          "market": "韩股",
+          "share": "HBM 50%",
+          "advantages": "HBM 先发",
+          "confidence": "报道"
+        },
+        {
+          "name": "三星电子",
+          "ticker": "005930.KS",
+          "market": "韩股",
+          "share": "DRAM 38%",
+          "advantages": "规模最大",
+          "confidence": "报道"
+        },
+        {
+          "name": "美光",
+          "ticker": "MU",
+          "market": "美股",
+          "share": "DRAM 24%",
+          "advantages": "美国本土",
+          "confidence": "报道"
+        }
+      ],
+      "watch_signals": [
+        "DRAM 合约价",
+        "HBM 认证"
+      ]
+    },
+    {
+      "id": "packaging",
+      "stage": "中游",
+      "name": "先进封装与测试",
+      "description": "CoWoS、2.5D/3D 封装、HBM 堆叠，AI 芯片的产能瓶颈之一",
+      "structure": "台积电主导先进封装",
+      "bottleneck": {
+        "concentration": 4,
+        "substitution": 4,
+        "rigidity": 5,
+        "expansion": 4,
+        "tightness": 4,
+        "expectation_gap": 2
+      },
+      "bottleneck_reason": "CoWoS 产能持续紧张，封测厂和设备商受益。",
+      "companies": [
+        {
+          "name": "台积电",
+          "ticker": "TSM",
+          "market": "美股",
+          "share": "CoWoS 主导",
+          "advantages": "制造 + 封装一体",
+          "confidence": "推测"
+        },
+        {
+          "name": "日月光",
+          "ticker": "ASX",
+          "market": "美股",
+          "share": "封测龙头",
+          "advantages": "CoWoS 外溢订单",
+          "confidence": "推测"
+        },
+        {
+          "name": "Amkor",
+          "ticker": "AMKR",
+          "market": "美股",
+          "share": "封测第二梯队",
+          "advantages": "美国本土封装",
+          "confidence": "推测"
+        },
+        {
+          "name": "长电科技",
+          "ticker": "600584.SS",
+          "market": "A股",
+          "share": "国内封测龙头",
+          "advantages": "Chiplet 封装",
+          "confidence": "推测"
+        },
+        {
+          "name": "通富微电",
+          "ticker": "002156.SZ",
+          "market": "A股",
+          "share": "AMD 主要封测伙伴",
+          "advantages": "大客户绑定",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "CoWoS 产能扩张",
+        "封测稼动率"
+      ]
+    },
+    {
+      "id": "ai_dc",
+      "stage": "下游",
+      "name": "AI 数据中心",
+      "description": "云厂商和 AI 公司的训练与推理集群",
+      "structure": "需求集中在少数巨头",
+      "bottleneck": {
+        "concentration": 2,
+        "substitution": 1,
+        "rigidity": 3,
+        "expansion": 1,
+        "tightness": 4,
+        "expectation_gap": 0
+      },
+      "bottleneck_reason": "整条链的需求源头，看资本开支。",
+      "companies": [
+        {
+          "name": "微软",
+          "ticker": "MSFT",
+          "market": "美股",
+          "share": "最大云厂商之一",
+          "advantages": "Azure + OpenAI",
+          "confidence": "推测"
+        },
+        {
+          "name": "谷歌",
+          "ticker": "GOOGL",
+          "market": "美股",
+          "share": "自研 TPU",
+          "advantages": "TPU + 云",
+          "confidence": "推测"
+        },
+        {
+          "name": "亚马逊",
+          "ticker": "AMZN",
+          "market": "美股",
+          "share": "AWS",
+          "advantages": "自研 Trainium",
+          "confidence": "推测"
+        },
+        {
+          "name": "Meta",
+          "ticker": "META",
+          "market": "美股",
+          "share": "最大采购方之一",
+          "advantages": "开源模型",
+          "confidence": "推测"
+        },
+        {
+          "name": "阿里巴巴",
+          "ticker": "BABA",
+          "market": "美股",
+          "share": "国内云龙头",
+          "advantages": "通义 + 阿里云",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "季度资本开支指引"
+      ]
+    },
+    {
+      "id": "consumer",
+      "stage": "下游",
+      "name": "消费电子",
+      "description": "手机、PC、可穿戴",
+      "structure": "品牌集中",
+      "bottleneck": {
+        "concentration": 2,
+        "substitution": 1,
+        "rigidity": 2,
+        "expansion": 1,
+        "tightness": 2,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "成熟市场，看换机周期和端侧 AI。",
+      "companies": [
+        {
+          "name": "苹果",
+          "ticker": "AAPL",
+          "market": "美股",
+          "share": "高端手机龙头",
+          "advantages": "自研芯片 + 生态",
+          "confidence": "推测"
+        },
+        {
+          "name": "小米集团",
+          "ticker": "1810.HK",
+          "market": "港股",
+          "share": "国产龙头",
+          "advantages": "手机 + 汽车 + IoT",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "出货量",
+        "端侧 AI 新品"
+      ]
+    },
+    {
+      "id": "auto",
+      "stage": "下游",
+      "name": "汽车电子",
+      "description": "智能驾驶芯片、功率器件、MCU",
+      "structure": "分散",
+      "bottleneck": {
+        "concentration": 2,
+        "substitution": 2,
+        "rigidity": 3,
+        "expansion": 2,
+        "tightness": 2,
+        "expectation_gap": 2
+      },
+      "bottleneck_reason": "SiC 与智驾芯片是看点。",
+      "companies": [
+        {
+          "name": "特斯拉",
+          "ticker": "TSLA",
+          "market": "美股",
+          "share": "智驾 + 自研芯片",
+          "advantages": "FSD",
+          "confidence": "推测"
+        },
+        {
+          "name": "比亚迪",
+          "ticker": "002594.SZ",
+          "market": "A股",
+          "share": "新能源车龙头",
+          "advantages": "垂直整合含功率半导体",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "新能源车销量",
+        "SiC 渗透率"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "eda",
+      "to": "design",
+      "label": "设计工具"
+    },
+    {
+      "from": "euv",
+      "to": "foundry",
+      "label": "光刻设备"
+    },
+    {
+      "from": "equipment",
+      "to": "foundry",
+      "label": "制造设备"
+    },
+    {
+      "from": "wafer",
+      "to": "foundry",
+      "label": "硅片"
+    },
+    {
+      "from": "materials",
+      "to": "foundry",
+      "label": "材料"
+    },
+    {
+      "from": "compound",
+      "to": "foundry",
+      "label": "化合物晶圆"
+    },
+    {
+      "from": "design",
+      "to": "foundry",
+      "label": "委托制造"
+    },
+    {
+      "from": "foundry",
+      "to": "packaging",
+      "label": "晶圆"
+    },
+    {
+      "from": "memory",
+      "to": "packaging",
+      "label": "HBM 堆叠"
+    },
+    {
+      "from": "packaging",
+      "to": "ai_dc",
+      "label": "AI 芯片"
+    },
+    {
+      "from": "packaging",
+      "to": "consumer",
+      "label": "SoC"
+    },
+    {
+      "from": "packaging",
+      "to": "auto",
+      "label": "车规芯片"
+    }
+  ],
+  "news_keywords": [
+    "半导体 扩产",
+    "晶圆代工 涨价",
+    "CoWoS 产能",
+    "光刻机 出口",
+    "先进封装",
+    "EDA 管制",
+    "semiconductor capex",
+    "TSMC CoWoS",
+    "foundry pricing",
+    "InP substrate",
+    "chip export controls"
+  ],
+  "as_of": "2026-12-09"
+}

@@ -1,0 +1,49 @@
+:root { --bg:#fafaf7; --fg:#1d1d1f; --muted:#6b6b70; --line:#e2e0d8; --accent:#2563eb;
+  --s1:#d7e7d3; --s2:#e9ecc4; --s3:#f6dfa6; --s4:#f4b98a; --s5:#e8826e; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background:var(--bg); color:var(--fg); font-size:14px; }
+header { display:flex; align-items:center; gap:24px; padding:10px 20px; border-bottom:1px solid var(--line); background:#fff; position:sticky; top:0; z-index:5; }
+header h1 { font-size:18px; margin:0; }
+nav button { background:none; border:none; padding:8px 12px; font-size:14px; cursor:pointer; color:var(--muted); border-radius:6px; }
+nav button.active { color:var(--fg); background:#efeee8; font-weight:600; }
+main { padding:16px 20px; }
+.tab { display:none; } .tab.active { display:block; }
+#tab-chain.active { display:grid; grid-template-columns: 220px 1fr; gap:20px; }
+.side input { width:100%; margin-bottom:6px; }
+.list { list-style:none; padding:0; margin:0 0 16px; }
+.list li { padding:6px 8px; border-radius:6px; cursor:pointer; display:flex; justify-content:space-between; }
+.list li:hover { background:#efeee8; } .list li.active { background:#e3ecfd; font-weight:600; }
+input, select, textarea { font:inherit; padding:7px 9px; border:1px solid var(--line); border-radius:6px; background:#fff; }
+textarea { width:100%; }
+button { font:inherit; padding:7px 14px; border-radius:6px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; }
+button.secondary { background:#fff; color:var(--accent); }
+button:disabled { opacity:.5; cursor:wait; }
+.bar { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px; }
+.bar input { min-width:240px; }
+.muted, .hint { color:var(--muted); } .hint { font-size:12px; }
+#graph { height:520px; border:1px solid var(--line); border-radius:10px; background:#fff; }
+.legend { font-size:12px; color:var(--muted); }
+.sw { display:inline-block; width:12px; height:12px; border-radius:3px; vertical-align:middle; }
+.sw.s1{background:var(--s1)} .sw.s3{background:var(--s3)} .sw.s5{background:var(--s5)}
+.two { display:grid; grid-template-columns: 1fr 1fr; gap:20px; }
+table { border-collapse:collapse; width:100%; background:#fff; }
+th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+th { font-size:12px; color:var(--muted); font-weight:500; }
+tr.click { cursor:pointer; } tr.click:hover { background:#f5f4ee; }
+.score { font-weight:600; padding:2px 6px; border-radius:4px; }
+.badge { display:inline-block; font-size:11px; padding:1px 6px; border-radius:10px; border:1px solid var(--line); margin-left:4px; color:var(--muted); white-space:nowrap; }
+.badge.披露 { border-color:#2f855a; color:#2f855a; } .badge.报道 { border-color:#2563eb; color:#2563eb; } .badge.推测 { border-color:#b7791f; color:#b7791f; }
+.badge.利好 { background:#fdecec; color:#c0392b; border-color:#f3b8b0; } .badge.利空 { background:#e8f5e9; color:#2e7d32; border-color:#a5d6a7; }
+.card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-bottom:14px; }
+.card h3 { margin-top:0; }
+.news-item { padding:10px 0; border-bottom:1px solid var(--line); }
+.news-item a { color:var(--fg); text-decoration:none; font-weight:500; } .news-item a:hover { color:var(--accent); }
+.news-item .meta { font-size:12px; color:var(--muted); margin-top:3px; }
+.co { color:var(--accent); cursor:pointer; }
+.kv { display:grid; grid-template-columns: repeat(auto-fill, minmax(150px,1fr)); gap:8px; }
+.kv div { background:#f5f4ee; border-radius:6px; padding:8px; } .kv b { display:block; font-size:15px; }
+.answer { margin-top:16px; background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px; line-height:1.7; white-space:pre-wrap; }
+.answer:empty { display:none; }
+#toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:#1d1d1f; color:#fff; padding:10px 16px; border-radius:8px; display:none; max-width:80vw; }
+.note { font-size:12px; color:#8a6d1f; background:#fdf6e3; border-radius:6px; padding:6px 10px; }
+@media (max-width: 900px) { #tab-chain.active, .two { grid-template-columns: 1fr; } }

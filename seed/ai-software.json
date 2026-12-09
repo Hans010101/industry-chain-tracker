@@ -1,0 +1,447 @@
+{
+  "name": "AI 与软件",
+  "summary": "算力云和基础模型集中在少数巨头，应用层分散。软件链的“瓶颈”更多是算力获取、数据和分发渠道，而不是产能。",
+  "note": "示例数据：份额与评分为整理时的大致水平和主观判断，标“披露/报道”的有公开出处，其余为推测，请以最新财报和行业数据核实。",
+  "segments": [
+    {
+      "id": "gpu_cloud",
+      "stage": "上游",
+      "name": "算力云 / GPU 租赁",
+      "description": "提供训练和推理算力",
+      "structure": "巨头 + 新兴 neocloud",
+      "bottleneck": {
+        "concentration": 3,
+        "substitution": 2,
+        "rigidity": 5,
+        "expansion": 3,
+        "tightness": 5,
+        "expectation_gap": 3
+      },
+      "bottleneck_reason": "算力供不应求，新兴 GPU 云（CoreWeave、Nebius）弹性大但杠杆高。",
+      "companies": [
+        {
+          "name": "微软",
+          "ticker": "MSFT",
+          "market": "美股",
+          "share": "Azure",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "亚马逊",
+          "ticker": "AMZN",
+          "market": "美股",
+          "share": "AWS",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "谷歌",
+          "ticker": "GOOGL",
+          "market": "美股",
+          "share": "GCP",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "CoreWeave",
+          "ticker": "CRWV",
+          "market": "美股",
+          "share": "GPU 云",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "Nebius",
+          "ticker": "NBIS",
+          "market": "美股",
+          "share": "GPU 云",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "IREN",
+          "ticker": "IREN",
+          "market": "美股",
+          "share": "矿企转 AI 云",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "GPU 租赁价格",
+        "大合同签约"
+      ]
+    },
+    {
+      "id": "data",
+      "stage": "上游",
+      "name": "数据与数据平台",
+      "description": "数据仓库、数据库、标注",
+      "structure": "分散",
+      "bottleneck": {
+        "concentration": 2,
+        "substitution": 3,
+        "rigidity": 4,
+        "expansion": 1,
+        "tightness": 2,
+        "expectation_gap": 2
+      },
+      "bottleneck_reason": "",
+      "companies": [
+        {
+          "name": "Snowflake",
+          "ticker": "SNOW",
+          "market": "美股",
+          "share": "云数仓",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "MongoDB",
+          "ticker": "MDB",
+          "market": "美股",
+          "share": "文档数据库",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "Databricks",
+          "ticker": "",
+          "market": "未上市",
+          "share": "数据 + AI 平台",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "数据平台 AI 收入"
+      ]
+    },
+    {
+      "id": "model",
+      "stage": "中游",
+      "name": "基础大模型",
+      "description": "通用大模型研发与 API",
+      "structure": "少数头部",
+      "bottleneck": {
+        "concentration": 4,
+        "substitution": 3,
+        "rigidity": 4,
+        "expansion": 3,
+        "tightness": 4,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "头部集中，多数未上市；上市公司里谷歌、Meta、阿里有自研模型。",
+      "companies": [
+        {
+          "name": "OpenAI",
+          "ticker": "",
+          "market": "未上市",
+          "share": "头部",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "Anthropic",
+          "ticker": "",
+          "market": "未上市",
+          "share": "头部",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "谷歌",
+          "ticker": "GOOGL",
+          "market": "美股",
+          "share": "Gemini",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "Meta",
+          "ticker": "META",
+          "market": "美股",
+          "share": "Llama",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "阿里巴巴",
+          "ticker": "BABA",
+          "market": "美股",
+          "share": "通义千问",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "深度求索",
+          "ticker": "",
+          "market": "未上市",
+          "share": "DeepSeek",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "新模型发布",
+        "API 降价"
+      ]
+    },
+    {
+      "id": "infra_sw",
+      "stage": "中游",
+      "name": "AI 基础软件与安全",
+      "description": "可观测性、边缘网络、安全",
+      "structure": "分散",
+      "bottleneck": {
+        "concentration": 2,
+        "substitution": 2,
+        "rigidity": 3,
+        "expansion": 1,
+        "tightness": 2,
+        "expectation_gap": 2
+      },
+      "bottleneck_reason": "",
+      "companies": [
+        {
+          "name": "Datadog",
+          "ticker": "DDOG",
+          "market": "美股",
+          "share": "可观测性",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "Cloudflare",
+          "ticker": "NET",
+          "market": "美股",
+          "share": "边缘推理/网络",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "CrowdStrike",
+          "ticker": "CRWD",
+          "market": "美股",
+          "share": "安全",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "AI 相关 ARR"
+      ]
+    },
+    {
+      "id": "enterprise",
+      "stage": "下游",
+      "name": "企业应用",
+      "description": "Copilot、智能体、行业软件",
+      "structure": "分散",
+      "bottleneck": {
+        "concentration": 2,
+        "substitution": 2,
+        "rigidity": 3,
+        "expansion": 1,
+        "tightness": 2,
+        "expectation_gap": 2
+      },
+      "bottleneck_reason": "",
+      "companies": [
+        {
+          "name": "微软",
+          "ticker": "MSFT",
+          "market": "美股",
+          "share": "Copilot",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "Salesforce",
+          "ticker": "CRM",
+          "market": "美股",
+          "share": "Agentforce",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "ServiceNow",
+          "ticker": "NOW",
+          "market": "美股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "Palantir",
+          "ticker": "PLTR",
+          "market": "美股",
+          "share": "AIP",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "金山办公",
+          "ticker": "688111.SS",
+          "market": "A股",
+          "share": "WPS AI",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "AI 产品付费率"
+      ]
+    },
+    {
+      "id": "consumer_app",
+      "stage": "下游",
+      "name": "消费应用与广告",
+      "description": "搜索、社交、内容、广告",
+      "structure": "巨头",
+      "bottleneck": {
+        "concentration": 3,
+        "substitution": 2,
+        "rigidity": 3,
+        "expansion": 1,
+        "tightness": 2,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "",
+      "companies": [
+        {
+          "name": "Meta",
+          "ticker": "META",
+          "market": "美股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "谷歌",
+          "ticker": "GOOGL",
+          "market": "美股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "腾讯控股",
+          "ticker": "0700.HK",
+          "market": "港股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "字节跳动",
+          "ticker": "",
+          "market": "未上市",
+          "share": "豆包",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "AI 带来的广告增量"
+      ]
+    },
+    {
+      "id": "edge",
+      "stage": "下游",
+      "name": "端侧 AI",
+      "description": "手机、PC、汽车上的本地模型",
+      "structure": "",
+      "bottleneck": {
+        "concentration": 2,
+        "substitution": 2,
+        "rigidity": 3,
+        "expansion": 1,
+        "tightness": 2,
+        "expectation_gap": 2
+      },
+      "bottleneck_reason": "",
+      "companies": [
+        {
+          "name": "苹果",
+          "ticker": "AAPL",
+          "market": "美股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "高通",
+          "ticker": "QCOM",
+          "market": "美股",
+          "share": "端侧 NPU",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "小米集团",
+          "ticker": "1810.HK",
+          "market": "港股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "AI 手机换机"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "gpu_cloud",
+      "to": "model",
+      "label": "算力"
+    },
+    {
+      "from": "data",
+      "to": "model",
+      "label": "数据"
+    },
+    {
+      "from": "model",
+      "to": "enterprise",
+      "label": "模型 API"
+    },
+    {
+      "from": "model",
+      "to": "consumer_app",
+      "label": "模型"
+    },
+    {
+      "from": "model",
+      "to": "edge",
+      "label": "小模型"
+    },
+    {
+      "from": "infra_sw",
+      "to": "enterprise",
+      "label": "基础软件"
+    },
+    {
+      "from": "gpu_cloud",
+      "to": "infra_sw",
+      "label": "云"
+    }
+  ],
+  "news_keywords": [
+    "大模型",
+    "AI 智能体",
+    "GPU 租赁",
+    "算力 租赁",
+    "OpenAI",
+    "Anthropic",
+    "DeepSeek",
+    "AI agent",
+    "GPU cloud",
+    "neocloud",
+    "AI software revenue"
+  ],
+  "as_of": "2026-12-09"
+}

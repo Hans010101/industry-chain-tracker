@@ -1,0 +1,580 @@
+{
+  "name": "存储",
+  "summary": "AI 带动 HBM 和服务器 DRAM 需求，挤占普通 DRAM 产能，存储进入涨价周期。HBM 由三家寡头供给，HBM 专用设备（TC 键合、测试）是冷门瓶颈。",
+  "note": "示例数据：份额与评分为整理时的大致水平和主观判断，标“披露/报道”的有公开出处，其余为推测，请以最新财报和行业数据核实。",
+  "segments": [
+    {
+      "id": "mem_equip",
+      "stage": "上游",
+      "name": "存储设备（刻蚀/沉积）",
+      "description": "3D NAND 高深宽比刻蚀、DRAM 微缩所需设备",
+      "structure": "寡头",
+      "bottleneck": {
+        "concentration": 4,
+        "substitution": 4,
+        "rigidity": 4,
+        "expansion": 4,
+        "tightness": 3,
+        "expectation_gap": 2
+      },
+      "bottleneck_reason": "存储资本开支回升直接拉动。",
+      "companies": [
+        {
+          "name": "泛林集团",
+          "ticker": "LRCX",
+          "market": "美股",
+          "share": "NAND 刻蚀龙头",
+          "advantages": "高深宽比刻蚀",
+          "confidence": "推测"
+        },
+        {
+          "name": "东京电子",
+          "ticker": "8035.T",
+          "market": "日股",
+          "share": "刻蚀/沉积",
+          "advantages": "全线设备",
+          "confidence": "推测"
+        },
+        {
+          "name": "中微公司",
+          "ticker": "688012.SS",
+          "market": "A股",
+          "share": "国产刻蚀",
+          "advantages": "长存/长鑫供应链",
+          "confidence": "推测"
+        },
+        {
+          "name": "拓荆科技",
+          "ticker": "688072.SS",
+          "market": "A股",
+          "share": "国产薄膜沉积",
+          "advantages": "PECVD/ALD",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "存储厂资本开支"
+      ]
+    },
+    {
+      "id": "hbm_equip",
+      "stage": "配套",
+      "name": "HBM 专用设备（TC 键合/测试/研磨）",
+      "description": "HBM 多层堆叠所需热压键合、晶圆研磨切割、测试设备",
+      "structure": "细分寡头",
+      "bottleneck": {
+        "concentration": 4,
+        "substitution": 4,
+        "rigidity": 5,
+        "expansion": 4,
+        "tightness": 5,
+        "expectation_gap": 3
+      },
+      "bottleneck_reason": "HBM 层数增加带动设备需求，细分供应商少、市值相对小。",
+      "companies": [
+        {
+          "name": "韩美半导体",
+          "ticker": "042700.KQ",
+          "market": "韩股",
+          "share": "TC 键合机主要供应商",
+          "advantages": "SK 海力士核心供应商",
+          "confidence": "报道"
+        },
+        {
+          "name": "爱德万测试",
+          "ticker": "6857.T",
+          "market": "日股",
+          "share": "存储/SoC 测试机龙头",
+          "advantages": "HBM 测试",
+          "confidence": "推测"
+        },
+        {
+          "name": "Disco",
+          "ticker": "6146.T",
+          "market": "日股",
+          "share": "研磨切割近乎垄断",
+          "advantages": "减薄与切割",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "HBM 层数升级",
+        "键合设备订单"
+      ]
+    },
+    {
+      "id": "controller",
+      "stage": "上游",
+      "name": "主控与接口芯片",
+      "description": "SSD 主控、内存接口芯片（RCD/DB）、CXL",
+      "structure": "细分寡头",
+      "bottleneck": {
+        "concentration": 3,
+        "substitution": 3,
+        "rigidity": 4,
+        "expansion": 2,
+        "tightness": 3,
+        "expectation_gap": 3
+      },
+      "bottleneck_reason": "DDR5/CXL 升级带来量价齐升。",
+      "companies": [
+        {
+          "name": "澜起科技",
+          "ticker": "688008.SS",
+          "market": "A股",
+          "share": "内存接口芯片龙头之一",
+          "advantages": "DDR5 RCD/MRCD",
+          "confidence": "推测"
+        },
+        {
+          "name": "慧荣科技",
+          "ticker": "SIMO",
+          "market": "美股",
+          "share": "SSD 主控龙头",
+          "advantages": "独立主控",
+          "confidence": "推测"
+        },
+        {
+          "name": "群联电子",
+          "ticker": "8299.TWO",
+          "market": "台股",
+          "share": "SSD 主控/模组",
+          "advantages": "企业级 SSD",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "DDR5 渗透率",
+        "CXL 导入"
+      ]
+    },
+    {
+      "id": "dram",
+      "stage": "中游",
+      "name": "DRAM",
+      "description": "内存颗粒",
+      "structure": "三家寡头",
+      "bottleneck": {
+        "concentration": 5,
+        "substitution": 4,
+        "rigidity": 5,
+        "expansion": 5,
+        "tightness": 5,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "三星 38%、SK 海力士 25%、美光 24%（Counterpoint 2026 Q2）；HBM 挤占产能，普通 DRAM 也在涨价。",
+      "companies": [
+        {
+          "name": "三星电子",
+          "ticker": "005930.KS",
+          "market": "韩股",
+          "share": "38%",
+          "advantages": "规模最大",
+          "confidence": "报道"
+        },
+        {
+          "name": "SK 海力士",
+          "ticker": "000660.KS",
+          "market": "韩股",
+          "share": "25%",
+          "advantages": "HBM 先发",
+          "confidence": "报道"
+        },
+        {
+          "name": "美光",
+          "ticker": "MU",
+          "market": "美股",
+          "share": "24%",
+          "advantages": "美国本土产能",
+          "confidence": "报道"
+        },
+        {
+          "name": "长鑫存储",
+          "ticker": "",
+          "market": "未上市",
+          "share": "国产 DRAM",
+          "advantages": "国产替代",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "DRAM 合约价",
+        "库存周数"
+      ]
+    },
+    {
+      "id": "hbm",
+      "stage": "中游",
+      "name": "HBM 高带宽内存",
+      "description": "与 GPU 封装在一起的堆叠内存，AI 芯片必需",
+      "structure": "三家寡头",
+      "bottleneck": {
+        "concentration": 5,
+        "substitution": 5,
+        "rigidity": 5,
+        "expansion": 5,
+        "tightness": 5,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "SK 海力士 50%、三星 33%、美光 18%（Counterpoint 2026 Q2）；扩产周期长、认证严。",
+      "companies": [
+        {
+          "name": "SK 海力士",
+          "ticker": "000660.KS",
+          "market": "韩股",
+          "share": "50%",
+          "advantages": "英伟达主力供应商",
+          "confidence": "报道"
+        },
+        {
+          "name": "三星电子",
+          "ticker": "005930.KS",
+          "market": "韩股",
+          "share": "33%",
+          "advantages": "HBM4 追赶",
+          "confidence": "报道"
+        },
+        {
+          "name": "美光",
+          "ticker": "MU",
+          "market": "美股",
+          "share": "18%",
+          "advantages": "能效优势",
+          "confidence": "报道"
+        }
+      ],
+      "watch_signals": [
+        "HBM4 认证",
+        "HBM 价格谈判"
+      ]
+    },
+    {
+      "id": "nand",
+      "stage": "中游",
+      "name": "NAND 闪存",
+      "description": "SSD 与手机存储颗粒",
+      "structure": "寡头",
+      "bottleneck": {
+        "concentration": 4,
+        "substitution": 3,
+        "rigidity": 4,
+        "expansion": 4,
+        "tightness": 4,
+        "expectation_gap": 2
+      },
+      "bottleneck_reason": "AI 推理带动企业级 SSD，NAND 价格回升。",
+      "companies": [
+        {
+          "name": "三星电子",
+          "ticker": "005930.KS",
+          "market": "韩股",
+          "share": "NAND 龙头",
+          "advantages": "层数领先",
+          "confidence": "推测"
+        },
+        {
+          "name": "SK 海力士",
+          "ticker": "000660.KS",
+          "market": "韩股",
+          "share": "含 Solidigm",
+          "advantages": "企业级 QLC",
+          "confidence": "推测"
+        },
+        {
+          "name": "铠侠",
+          "ticker": "285A.T",
+          "market": "日股",
+          "share": "前三",
+          "advantages": "BiCS",
+          "confidence": "推测"
+        },
+        {
+          "name": "闪迪",
+          "ticker": "SNDK",
+          "market": "美股",
+          "share": "与铠侠合资",
+          "advantages": "消费级品牌",
+          "confidence": "推测"
+        },
+        {
+          "name": "美光",
+          "ticker": "MU",
+          "market": "美股",
+          "share": "前五",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "长江存储",
+          "ticker": "",
+          "market": "未上市",
+          "share": "国产 NAND",
+          "advantages": "Xtacking 架构",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "NAND 合约价",
+        "企业级 SSD 需求"
+      ]
+    },
+    {
+      "id": "module",
+      "stage": "中游",
+      "name": "模组与品牌",
+      "description": "把颗粒做成内存条、SSD、嵌入式存储",
+      "structure": "分散",
+      "bottleneck": {
+        "concentration": 2,
+        "substitution": 1,
+        "rigidity": 3,
+        "expansion": 1,
+        "tightness": 3,
+        "expectation_gap": 3
+      },
+      "bottleneck_reason": "涨价周期中库存收益大，弹性高但护城河浅。",
+      "companies": [
+        {
+          "name": "江波龙",
+          "ticker": "301308.SZ",
+          "market": "A股",
+          "share": "国内模组龙头",
+          "advantages": "Lexar 品牌 + 企业级",
+          "confidence": "推测"
+        },
+        {
+          "name": "佰维存储",
+          "ticker": "688525.SS",
+          "market": "A股",
+          "share": "嵌入式/先进封测",
+          "advantages": "封测一体",
+          "confidence": "推测"
+        },
+        {
+          "name": "德明利",
+          "ticker": "001309.SZ",
+          "market": "A股",
+          "share": "主控 + 模组",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "颗粒成本",
+        "库存跌价/升值"
+      ]
+    },
+    {
+      "id": "ai_server",
+      "stage": "下游",
+      "name": "AI 服务器 / 加速卡",
+      "description": "GPU 搭配 HBM 与大容量 DRAM",
+      "structure": "",
+      "bottleneck": {
+        "concentration": 2,
+        "substitution": 1,
+        "rigidity": 4,
+        "expansion": 1,
+        "tightness": 4,
+        "expectation_gap": 0
+      },
+      "bottleneck_reason": "需求源头。",
+      "companies": [
+        {
+          "name": "英伟达",
+          "ticker": "NVDA",
+          "market": "美股",
+          "share": "最大 HBM 采购方",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "AMD",
+          "ticker": "AMD",
+          "market": "美股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "博通",
+          "ticker": "AVGO",
+          "market": "美股",
+          "share": "ASIC 需要 HBM",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "GPU 出货"
+      ]
+    },
+    {
+      "id": "dc_storage",
+      "stage": "下游",
+      "name": "数据中心存储",
+      "description": "企业级 SSD 与存储系统",
+      "structure": "",
+      "bottleneck": {
+        "concentration": 2,
+        "substitution": 1,
+        "rigidity": 3,
+        "expansion": 1,
+        "tightness": 3,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "AI 推理带动大容量 SSD。",
+      "companies": [
+        {
+          "name": "戴尔",
+          "ticker": "DELL",
+          "market": "美股",
+          "share": "服务器与存储",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "Pure Storage",
+          "ticker": "PSTG",
+          "market": "美股",
+          "share": "全闪存阵列",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "NetApp",
+          "ticker": "NTAP",
+          "market": "美股",
+          "share": "企业存储",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "企业级 SSD 订单"
+      ]
+    },
+    {
+      "id": "device",
+      "stage": "下游",
+      "name": "手机与 PC",
+      "description": "消费终端存储",
+      "structure": "",
+      "bottleneck": {
+        "concentration": 2,
+        "substitution": 1,
+        "rigidity": 2,
+        "expansion": 1,
+        "tightness": 2,
+        "expectation_gap": 1
+      },
+      "bottleneck_reason": "成本上涨压缩品牌毛利。",
+      "companies": [
+        {
+          "name": "苹果",
+          "ticker": "AAPL",
+          "market": "美股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "联想集团",
+          "ticker": "0992.HK",
+          "market": "港股",
+          "share": "PC 龙头",
+          "advantages": "",
+          "confidence": "推测"
+        },
+        {
+          "name": "小米集团",
+          "ticker": "1810.HK",
+          "market": "港股",
+          "share": "",
+          "advantages": "",
+          "confidence": "推测"
+        }
+      ],
+      "watch_signals": [
+        "终端涨价"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "mem_equip",
+      "to": "dram",
+      "label": "设备"
+    },
+    {
+      "from": "mem_equip",
+      "to": "nand",
+      "label": "设备"
+    },
+    {
+      "from": "hbm_equip",
+      "to": "hbm",
+      "label": "堆叠/测试设备"
+    },
+    {
+      "from": "dram",
+      "to": "hbm",
+      "label": "DRAM 裸片"
+    },
+    {
+      "from": "hbm",
+      "to": "ai_server",
+      "label": "HBM"
+    },
+    {
+      "from": "dram",
+      "to": "ai_server",
+      "label": "服务器内存"
+    },
+    {
+      "from": "dram",
+      "to": "module",
+      "label": "颗粒"
+    },
+    {
+      "from": "nand",
+      "to": "module",
+      "label": "颗粒"
+    },
+    {
+      "from": "controller",
+      "to": "module",
+      "label": "主控"
+    },
+    {
+      "from": "nand",
+      "to": "dc_storage",
+      "label": "企业级 SSD"
+    },
+    {
+      "from": "controller",
+      "to": "dc_storage",
+      "label": "主控"
+    },
+    {
+      "from": "module",
+      "to": "device",
+      "label": "内存/SSD"
+    }
+  ],
+  "news_keywords": [
+    "HBM",
+    "DRAM 涨价",
+    "NAND 价格",
+    "存储 扩产",
+    "HBM4",
+    "长鑫存储",
+    "长江存储",
+    "memory prices",
+    "HBM supply",
+    "SK hynix HBM",
+    "Micron HBM",
+    "DRAM contract price"
+  ],
+  "as_of": "2026-12-09"
+}
