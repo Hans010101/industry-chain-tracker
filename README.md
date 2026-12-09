@@ -16,7 +16,11 @@
 
 内置四条示例产业链：半导体、存储、AI 算力与硬件、AI 与软件。示例数据是整理时的大致水平和主观评分，标“披露/报道”的有公开出处，其余为推测。
 
-## 快速开始
+## 线上部署（Cloudflare）
+
+见 [worker/README.md](worker/README.md)：Workers + D1 + 每小时定时抓新闻，用 Cloudflare Access 限制只有自己能登录。
+
+## 本地运行（Python 版）
 
 ```bash
 git clone <仓库地址> && cd industry-chain-tracker
@@ -54,6 +58,6 @@ pip install -r requirements-dev.txt
 pytest -q
 ```
 
-结构：`app/main.py`（接口与定时任务）、`app/analysis.py`（拆解、归类、雷达、问答）、`app/prompts.py`（提示词）、`app/news.py`（抓取）、`app/market.py`（行情）、`app/scoring.py`（评分）、`app/static/`（前端）、`seed/`（示例产业链）。数据存在 `data/tracker.db`（SQLite）。
+结构：`web/`（前端，两版共用）、`seed/`（示例产业链，两版共用）、`worker/`（Cloudflare 版，TypeScript）、`app/main.py`（接口与定时任务）、`app/analysis.py`（拆解、归类、雷达、问答）、`app/prompts.py`（提示词）、`app/news.py`（抓取）、`app/market.py`（行情）、`app/scoring.py`（评分）。数据存在 `data/tracker.db`（SQLite）。
 
 本工具仅供个人研究，不构成投资建议。

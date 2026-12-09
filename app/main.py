@@ -14,7 +14,8 @@ from . import analysis, config, db, llm, market, scoring
 log = logging.getLogger("ict")
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 
-STATIC = Path(__file__).parent / "static"
+WEB = config.ROOT / "web"
+STATIC = WEB / "static"
 SEED = config.ROOT / "seed"
 
 
@@ -69,7 +70,7 @@ def _llm_call(fn, *a, **kw):
 
 @app.get("/")
 def index():
-    return FileResponse(STATIC / "index.html")
+    return FileResponse(WEB / "index.html")
 
 
 @app.get("/api/status")

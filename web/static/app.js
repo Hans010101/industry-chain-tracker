@@ -178,7 +178,7 @@ function renderCompany(name, co, inChains) {
 
 function fmt(k, v) {
   if (v === null || v === undefined) return "-";
-  if (["revenueGrowth", "grossMargins", "operatingMargins", "heldPercentInstitutions"].includes(k)) return (v * 100).toFixed(1) + "%";
+  if (["revenueGrowth", "grossMargins", "operatingMargins", "heldPercentInstitutions", "change1y", "offHigh"].includes(k)) return (v * 100).toFixed(1) + "%";
   if (["marketCap", "freeCashflow"].includes(k)) return v >= 1e12 ? (v / 1e12).toFixed(2) + " 万亿" : (v / 1e8).toFixed(1) + " 亿";
   if (typeof v === "number") return v.toFixed(2).replace(/\.00$/, "");
   return esc(v);
@@ -197,7 +197,7 @@ async function loadFundamentals(ticker) {
   const box = $("#fund"); if (!box) return;
   if (d.error) { box.innerHTML = `<h3>基本面</h3><p class="muted">${esc(d.error)}</p>`; return; }
   const kv = Object.entries(d.labels).filter(([k]) => k !== "currency").map(([k, l]) => `<div>${esc(l)}<b>${fmt(k, d[k])}</b></div>`).join("");
-  box.innerHTML = `<h3>基本面 <span class="hint">${esc(d.name || "")} · ${esc(d.currency || "")} · 数据来自 Yahoo Finance</span></h3><div class="kv">${kv}</div>${sparkline(d.history)}`;
+  box.innerHTML = `<h3>基本面 <span class="hint">${esc(d.name || "")} · ${esc(d.currency || "")} · 数据来自 Yahoo Finance，可能有延迟</span></h3><div class="kv">${kv}</div>${sparkline(d.history)}`;
 }
 
 $("#btn-company").addEventListener("click", () => loadCompany($("#company-input").value));
