@@ -10,7 +10,7 @@
       "binding": "DB",
       "database_name": "ict",
       // 首次部署前用 `npx wrangler d1 create ict` 创建，再把返回的 id 填到这里
-      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+      "database_id": "d12ceae5-6241-4333-bd68-1cb246f36645"
     }
   ],
   // 每小时第 7 分钟抓一次新闻
