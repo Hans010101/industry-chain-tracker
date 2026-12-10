@@ -20,6 +20,8 @@ def _load_dotenv() -> None:
 _load_dotenv()
 
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "")
+if OPENROUTER_API_KEY.endswith("..."):  # .env.example 里的占位符
+    OPENROUTER_API_KEY = ""
 OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL", "anthropic/claude-sonnet-5.5")
 OPENROUTER_BASE_URL = os.getenv("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1")
 DB_PATH = Path(os.getenv("ICT_DB_PATH", str(ROOT / "data" / "tracker.db")))
